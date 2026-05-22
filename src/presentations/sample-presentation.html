@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sample Presentation — Blockstudio</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body class="bg-bg-deep text-text-main font-sans overflow-hidden">
+
+    <!-- presentation -->
+    <div class="presentation">
+
+      <!-- presentation-nav -->
+      <nav class="presentation-nav fixed bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-4 z-50
+                  bg-bg-card border border-border-subtle rounded-full px-6 py-3">
+        <button data-nav="prev"
+                class="presentation-nav-prev text-text-dim hover:text-text-main transition-colors font-mono text-sm">
+          ← Prev
+        </button>
+        <span class="presentation-slide-count text-kicker text-xs font-mono">1 / 3</span>
+        <button data-nav="next"
+                class="presentation-nav-next text-accent hover:text-text-main transition-colors font-mono text-sm">
+          Next →
+        </button>
+      </nav>
+
+      <!-- presentation-progress -->
+      <div class="presentation-progress fixed top-0 left-0 w-full h-0.5 bg-border-subtle z-50">
+        <div class="presentation-progress-bar h-full bg-accent transition-all duration-500 w-0"></div>
+      </div>
+
+      <!-- ── Slide 1: Hero ─────────────────────────────────────────── -->
+      <section class="slide">
+
+        <!-- slide-content -->
+        <div class="slide-content flex flex-col justify-center h-full gap-6">
+
+          <p class="slide-kicker text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            01. Introduction
+          </p>
+
+          <h1 class="slide-title text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            Block<span class="text-accent">studio</span>
+          </h1>
+
+          <div class="slide-accent-divider w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.45">
+          </div>
+
+          <p class="slide-subtitle text-kicker text-lg max-w-lg"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.55">
+            A developer-centric presentation system built on HTML, Tailwind v4, and Motion JS.
+          </p>
+
+        </div>
+      </section>
+
+      <!-- ── Slide 2: Split layout ─────────────────────────────────── -->
+      <section class="slide">
+
+        <div class="slide-split h-full">
+
+          <!-- Left column -->
+          <div class="slide-left flex flex-col justify-center gap-6">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              02. Tech stack
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Built on <span class="text-accent">Modern</span> Tools
+            </h2>
+            <p class="text-text-dim leading-relaxed"
+               data-animate="animate-fade-in"
+               data-animate-delay="0.4">
+              Every slide is a standard HTML section — portable, version-controlled, and instantly deployable via Surge.
+            </p>
+          </div>
+
+          <!-- Right column -->
+          <div class="slide-right flex flex-col justify-center gap-4"
+               data-animate="animate-scale-in"
+               data-animate-delay="0.3">
+            <div class="slide-card">
+              <ul class="slide-stack-list flex flex-col gap-4 list-none p-0 m-0">
+                <li class="slide-stack-item flex items-center gap-3">
+                  <span class="text-accent font-mono">▸</span>
+                  <span class="font-bold">Vite</span>
+                  <span class="text-text-dim text-sm font-mono ml-auto">build tool</span>
+                </li>
+                <li class="slide-stack-item flex items-center gap-3 border-t border-border-subtle pt-4">
+                  <span class="text-accent font-mono">▸</span>
+                  <span class="font-bold">Tailwind v4</span>
+                  <span class="text-text-dim text-sm font-mono ml-auto">styling</span>
+                </li>
+                <li class="slide-stack-item flex items-center gap-3 border-t border-border-subtle pt-4">
+                  <span class="text-accent font-mono">▸</span>
+                  <span class="font-bold">Motion JS</span>
+                  <span class="text-text-dim text-sm font-mono ml-auto">animations</span>
+                </li>
+                <li class="slide-stack-item flex items-center gap-3 border-t border-border-subtle pt-4">
+                  <span class="text-accent font-mono">▸</span>
+                  <span class="font-bold">jQuery</span>
+                  <span class="text-text-dim text-sm font-mono ml-auto">DOM / events</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ── Slide 3: Triple grid ───────────────────────────────────── -->
+      <section class="slide">
+
+        <div class="slide-content flex flex-col gap-10 h-full justify-center">
+
+          <div class="slide-header flex flex-col gap-3">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              03. Get started
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Three Steps to <span class="text-accent">Ship</span>
+            </h2>
+          </div>
+
+          <div class="slide-triple"
+               data-animate="animate-scale-in"
+               data-animate-delay="0.35">
+
+            <div class="slide-card flex flex-col gap-3">
+              <span class="text-accent font-mono text-2xl font-bold">01</span>
+              <h3 class="text-heading font-semibold">Create</h3>
+              <p class="text-text-dim text-sm leading-relaxed">
+                Add a new <code class="text-code text-accent">presentations/my-deck.html</code> file and build your slides as
+                <code class="text-code text-accent">&lt;section class="slide"&gt;</code> elements.
+              </p>
+            </div>
+
+            <div class="slide-card flex flex-col gap-3">
+              <span class="text-accent font-mono text-2xl font-bold">02</span>
+              <h3 class="text-heading font-semibold">Animate</h3>
+              <p class="text-text-dim text-sm leading-relaxed">
+                Attach <code class="text-code text-accent">data-animate="animate-slide-up"</code> to any element. The
+                presentation engine fires animations automatically on slide enter.
+              </p>
+            </div>
+
+            <div class="slide-card flex flex-col gap-3">
+              <span class="text-accent font-mono text-2xl font-bold">03</span>
+              <h3 class="text-heading font-semibold">Deploy</h3>
+              <p class="text-text-dim text-sm leading-relaxed">
+                Push to <code class="text-code text-accent">main</code>. GitHub Actions runs
+                <code class="text-code text-accent">npm run build</code> and deploys the
+                <code class="text-code text-accent">./dist</code> folder to Surge automatically.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /presentation -->
+
+    <script type="module" src="/src/scripts/presentation.js"></script>
+  </body>
+</html>

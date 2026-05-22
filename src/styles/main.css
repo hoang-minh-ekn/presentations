@@ -1,0 +1,330 @@
+/* Google Fonts — must precede @import "tailwindcss" */
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&family=Azeret+Mono:wght@400;500&display=swap");
+
+@import "tailwindcss";
+
+/*
+ * Design Tokens — "Cyber Slate" dark theme
+ * All tokens are registered inside @theme so Tailwind v4 generates utility classes automatically.
+ */
+@theme {
+  /* ── Colors ──────────────────────────────────────────────────── */
+  --color-bg-deep: #050505;
+  --color-bg-card: #121212;
+  --color-accent: #00a3ff;
+  --color-accent-glow: rgba(0, 163, 255, 0.3);
+  --color-text-main: #f5f5f5;
+  --color-text-dim: #a0a0a0;
+  --color-border-subtle: #222222;
+  --color-border-light: #333333;
+  --color-positive: #00ff9c;
+  --color-warning: #ffcc00;
+  --color-danger: #ff4b4b;
+
+  /* ── Typography ──────────────────────────────────────────────── */
+  --font-sans: "Urbanist", sans-serif;
+  --font-mono: "Azeret Mono", monospace;
+
+  /* ── Font sizes (slide scale) ────────────────────────────────── */
+  --text-title-hero: 84px;
+  --text-slide-title: 48px;
+  --text-heading: 28px;
+  --text-kicker: 20px;
+  --text-code: 16px;
+
+  /* ── Spacing ─────────────────────────────────────────────────── */
+  --spacing-slide-pad: 60px;
+  --spacing-col-gap: 60px;
+  --spacing-card-gap: 30px;
+
+  /* ── Border radius ───────────────────────────────────────────── */
+  --radius-card: 20px;
+
+  /* ── Slide dimensions ────────────────────────────────────────── */
+  --slide-width: 1280px;
+  --slide-height: 720px;
+}
+
+/* ── Base reset for slides ───────────────────────────────────────── */
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-deep);
+    color: var(--color-text-main);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}
+
+/* ── Utility / component layer ───────────────────────────────────── */
+@layer utilities {
+
+  /* Prevent flash: animated elements start invisible; Motion JS controls visibility */
+  [data-animate] {
+    opacity: 0;
+  }
+
+  /* Typewriter cursor — used by animate-typewriter */
+  .tw-cursor {
+    display: inline-block;
+    color: var(--color-accent);
+    animation: tw-blink 0.8s step-end infinite;
+  }
+
+  @keyframes tw-blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0; }
+  }
+
+  /* Slide container */
+  .slide {
+    width: var(--slide-width);
+    height: var(--slide-height);
+    padding: var(--spacing-slide-pad);
+    background-color: var(--color-bg-deep);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Card / panel surface */
+  .slide-card {
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-card);
+    border: 1px solid var(--color-border-subtle);
+    padding: var(--spacing-card-gap);
+  }
+
+  /* Accent glow behind elements */
+  .accent-glow {
+    box-shadow: 0 0 80px var(--color-accent-glow);
+  }
+
+  /* Typography helpers */
+  .text-hero {
+    font-size: var(--text-title-hero);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .text-slide-title {
+    font-size: var(--text-slide-title);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+  }
+
+  .text-heading {
+    font-size: var(--text-heading);
+    font-weight: 600;
+  }
+
+  .text-kicker {
+    font-family: var(--font-mono);
+    font-size: var(--text-kicker);
+    font-weight: 400;
+    color: var(--color-text-dim);
+  }
+
+  .text-code {
+    font-family: var(--font-mono);
+    font-size: var(--text-code);
+    font-weight: 500;
+  }
+
+  /* Layout helpers */
+  .slide-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-col-gap);
+    height: 100%;
+  }
+
+  .slide-triple {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-card-gap);
+  }
+
+  /* ── Display-scale number for section transitions ──────────── */
+  .text-display {
+    font-size: 120px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -3px;
+  }
+
+  /* ── Split layout variant for use inside flex columns ─────── */
+  .slide-split-flex {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-col-gap);
+    flex: 1;
+    min-height: 0;
+  }
+
+  /* ── Background radial glow from top-right corner ─────────── */
+  .slide-glow-tr::before {
+    content: '';
+    position: absolute;
+    top: -120px;
+    right: -120px;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(0, 163, 255, 0.2) 0%, transparent 65%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .slide-glow-tr > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ── Terminal / code block ─────────────────────────────────── */
+  .slide-code-block {
+    background-color: #080808;
+    border-radius: 12px;
+    border: 1px solid var(--color-border-light);
+    padding: 18px 22px;
+    font-family: var(--font-mono);
+    font-size: var(--text-code);
+    line-height: 1.8;
+    color: var(--color-text-dim);
+  }
+
+  .slide-code-prompt {
+    color: var(--color-accent);
+    margin-right: 4px;
+  }
+
+  .slide-code-value {
+    color: var(--color-text-main);
+  }
+
+  /* ── File-system table ─────────────────────────────────────── */
+  .slide-table {
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .slide-table-head {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    background-color: var(--color-border-subtle);
+  }
+
+  .slide-table-row {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .slide-table-th {
+    padding: 10px 24px;
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-text-dim);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .slide-table-key {
+    padding: 14px 24px;
+    background-color: var(--color-bg-card);
+    font-family: var(--font-mono);
+    font-size: var(--text-code);
+    color: var(--color-accent);
+    display: flex;
+    align-items: center;
+  }
+
+  .slide-table-val {
+    padding: 14px 24px;
+    font-size: 16px;
+    color: var(--color-text-dim);
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+  }
+
+  .slide-table-row:nth-child(odd) .slide-table-key {
+    background-color: #0d0d0d;
+  }
+
+  .slide-table-row:nth-child(odd) .slide-table-val {
+    background-color: rgba(0, 0, 0, 0.2);
+  }
+
+  /* ── SWOT card system ──────────────────────────────────────── */
+  .slide-swot-card {
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-card);
+    border: 1px solid var(--color-border-subtle);
+    padding: var(--spacing-card-gap);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 100%;
+  }
+
+  .slide-swot-label {
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .slide-swot-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .slide-swot-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .slide-swot-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 16px;
+    color: var(--color-text-dim);
+    line-height: 1.5;
+  }
+
+  .slide-swot-item-label {
+    font-weight: 600;
+    color: var(--color-text-main);
+  }
+
+  .slide-swot-bullet {
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    margin-top: 3px;
+  }
+}

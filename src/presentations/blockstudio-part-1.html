@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blockstudio — Modern Block Development Framework</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  </head>
+  <body class="bg-bg-deep text-text-main font-sans overflow-hidden">
+
+    <!-- presentation -->
+    <div class="presentation">
+
+      <!-- presentation-nav -->
+      <nav class="presentation-nav fixed bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-4 z-50
+                  bg-bg-card border border-border-subtle rounded-full px-6 py-3">
+        <button data-nav="prev"
+                class="presentation-nav-prev text-text-dim hover:text-text-main transition-colors font-mono text-base">
+          ← Prev
+        </button>
+        <span class="presentation-slide-count text-kicker font-mono">1 / 14</span>
+        <button data-nav="next"
+                class="presentation-nav-next text-accent hover:text-text-main transition-colors font-mono text-base">
+          Next →
+        </button>
+      </nav>
+
+      <!-- presentation-progress -->
+      <div class="presentation-progress fixed top-0 left-0 w-full h-0.5 bg-border-subtle z-50">
+        <div class="presentation-progress-bar h-full bg-accent transition-all duration-500 w-0"></div>
+      </div>
+
+      <!-- ── Slide 1: Title ──────────────────────────────────────────── -->
+      <section class="slide slide-glow-tr">
+
+        <div class="flex flex-col justify-center h-full gap-6">
+
+          <p class="text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            // WordPress Development Evolved
+          </p>
+
+          <h1 class="text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            BLOCK<span class="text-accent">STUDIO</span>
+          </h1>
+
+          <div class="w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.4">
+          </div>
+
+          <p class="text-xl text-text-dim max-w-lg"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.55">
+            Modern Block Development Framework
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 2: Section 01 Transition ─────────────────────────── -->
+      <section class="slide slide-glow-tr">
+
+        <!-- slide-content -->
+        <div class="slide-content flex flex-col justify-center h-full gap-6">
+
+          <p class="slide-kicker text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            // Section 01
+          </p>
+
+          <h2 class="slide-title text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            What is <span class="text-accent">Blockstudio?</span>
+          </h2>
+
+          <div class="slide-accent-divider w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.45">
+          </div>
+
+          <p class="slide-subtitle text-kicker text-lg max-w-lg"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.55">
+            Simplifying the Gutenberg Experience
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 3: Core Philosophy ───────────────────────────────── -->
+      <section class="slide">
+
+        <div class="flex flex-col h-full gap-6">
+
+          <!-- slide-header -->
+          <div class="flex flex-col gap-2">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              01. What is Blockstudio?
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Core <span class="text-accent">Philosophy</span>
+            </h2>
+          </div>
+
+          <!-- slide-split-flex -->
+          <div class="slide-split-flex">
+
+            <!-- Left: Text content -->
+            <div class="flex flex-col justify-center gap-5"
+                 data-animate="animate-fade-in"
+                 data-animate-delay="0.35">
+
+              <p class="text-text-dim leading-relaxed">
+                Blockstudio is a modern framework designed to build custom blocks for the WordPress
+                Gutenberg editor <span class="text-text-main">without the complexity of React,
+                heavy build tools, or deep JavaScript knowledge.</span>
+              </p>
+
+              <ul class="flex flex-col gap-3 list-none p-0 m-0">
+                <li class="flex items-start gap-3">
+                  <span class="text-accent font-mono mt-0.5 shrink-0">▸</span>
+                  <span class="text-text-dim leading-relaxed">
+                    <span class="text-text-main font-medium">File-system based registration</span>
+                    — configuration through folder structure
+                  </span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-accent font-mono mt-0.5 shrink-0">▸</span>
+                  <span class="text-text-dim leading-relaxed">
+                    <span class="text-text-main font-medium">Zero setup</span>
+                    — No Webpack, Vite, or complex npm environments to configure
+                  </span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-accent font-mono mt-0.5 shrink-0">▸</span>
+                  <span class="text-text-dim leading-relaxed">
+                    Engineered explicitly for
+                    <span class="text-text-main font-medium">high-performance custom WordPress theme development</span>
+                  </span>
+                </li>
+              </ul>
+
+            </div>
+
+            <!-- Right: Image -->
+            <div class="slide-card overflow-hidden p-0"
+                 data-animate="animate-scale-in"
+                 data-animate-delay="0.3">
+              <img src="https://developer.wordpress.org/news/files/2025/09/interactive-toggle-plain.webp"
+                   alt="WordPress Gutenberg editor with modular blocks"
+                   class="w-full h-full object-cover" />
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 4: Section 02 Transition ─────────────────────────── -->
+      <section class="slide slide-glow-tr">
+
+        <!-- slide-content -->
+        <div class="slide-content flex flex-col justify-center h-full gap-6">
+
+          <p class="slide-kicker text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            // Section 02
+          </p>
+
+          <h2 class="slide-title text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            How to <span class="text-accent">Start</span>
+          </h2>
+
+          <div class="slide-accent-divider w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.45">
+          </div>
+
+          <p class="slide-subtitle text-kicker text-lg max-w-lg"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.55">
+            Two simple ways to integrate the framework
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 5: Installation Methods ──────────────────────────── -->
+      <section class="slide">
+
+        <div class="flex flex-col h-full gap-6">
+
+          <!-- slide-header -->
+          <div class="flex flex-col gap-2">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              02. How to Start
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Installation <span class="text-accent">Methods</span>
+            </h2>
+          </div>
+
+          <!-- slide-split-flex -->
+          <div class="slide-split-flex"
+               data-animate="animate-scale-in"
+               data-animate-delay="0.35">
+
+            <!-- Tile 1: Via Composer -->
+            <div class="slide-card flex flex-col gap-5">
+              <div class="flex items-center gap-3">
+                <span class="text-accent text-2xl"><i class="fa-solid fa-terminal"></i></span>
+                <h3 class="text-heading font-semibold">Via Composer</h3>
+                <span class="text-text-dim font-mono ml-auto bg-border-subtle px-2 py-1 rounded">Recommended</span>
+              </div>
+              <p class="text-text-dim leading-relaxed">
+                The standard approach for professional workflows, continuous integration,
+                and version-controlled environments.
+              </p>
+              <div class="slide-code-block">
+                <span class="slide-code-prompt">$</span>
+                <span class="slide-code-value">composer require blockstudio/blockstudio</span>
+              </div>
+            </div>
+
+            <!-- Tile 2: Via ZIP -->
+            <div class="slide-card flex flex-col gap-5">
+              <div class="flex items-center gap-3">
+                <span class="text-accent text-2xl"><i class="fa-solid fa-file-zipper"></i></span>
+                <h3 class="text-heading font-semibold">Via ZIP File</h3>
+              </div>
+              <p class="text-text-dim leading-relaxed">
+                Quick installation for traditional sites, staging environments,
+                or testing playgrounds.
+              </p>
+              <ol class="flex flex-col gap-3 list-none p-0 m-0">
+                <li class="flex items-start gap-3">
+                  <span class="text-accent font-mono font-bold shrink-0">01</span>
+                  <span class="text-text-dim">
+                    Download the repository from
+                    <span class="text-accent font-mono">github.com/inline0/blockstudio</span>
+                  </span>
+                </li>
+                <li class="flex items-start gap-3 border-t border-border-subtle pt-3">
+                  <span class="text-accent font-mono font-bold shrink-0">02</span>
+                  <span class="text-text-dim">
+                    Upload ZIP via
+                    <span class="text-text-main">WP Dashboard → Plugins → Add New → Upload Plugin</span>
+                  </span>
+                </li>
+                <li class="flex items-start gap-3 border-t border-border-subtle pt-3">
+                  <span class="text-accent font-mono font-bold shrink-0">03</span>
+                  <span class="text-text-dim">
+                    Activate the plugin and you're immediately ready to build
+                  </span>
+                </li>
+              </ol>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 6: Section 03 Transition ─────────────────────────── -->
+      <section class="slide slide-glow-tr">
+
+        <!-- slide-content -->
+        <div class="slide-content flex flex-col justify-center h-full gap-6">
+
+          <p class="slide-kicker text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            // Section 03
+          </p>
+
+          <h2 class="slide-title text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            Main <span class="text-accent">Functionalities</span>
+          </h2>
+
+          <div class="slide-accent-divider w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.45">
+          </div>
+
+          <p class="slide-subtitle text-kicker text-lg max-w-lg"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.55">
+            Powerful developer-first features
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 7: Why Developers Love It ────────────────────────── -->
+      <section class="slide">
+
+        <div class="flex flex-col gap-8 h-full justify-center">
+
+          <!-- slide-header -->
+          <div class="flex flex-col gap-3">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              03. Main Functionalities
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Why Developers <span class="text-accent">Love It</span>
+            </h2>
+          </div>
+
+          <!-- slide-triple -->
+          <div class="slide-triple"
+               data-animate="animate-scale-in"
+               data-animate-delay="0.35">
+
+            <!-- Card 1: Declarative Setup -->
+            <div class="slide-card flex flex-col gap-4">
+              <span class="text-accent text-3xl"><i class="fa-solid fa-code"></i></span>
+              <h3 class="text-heading font-semibold">JSON + Twig</h3>
+              <p class="text-text-dim leading-relaxed">
+                Build WordPress blocks using clean JSON files for layout schema and Twig or
+                standard HTML for templating. Zero messy PHP registration logic required.
+              </p>
+              <span class="text-kicker mt-auto">Declarative Setup</span>
+            </div>
+
+            <!-- Card 2: Modern Utilities -->
+            <div class="slide-card flex flex-col gap-4">
+              <span class="text-accent text-3xl"><i class="fa-brands fa-css3"></i></span>
+              <h3 class="text-heading font-semibold">Tailwind v4 Support</h3>
+              <p class="text-text-dim leading-relaxed">
+                Built-in, compile-free Tailwind CSS support right out of the box. Write powerful
+                modern utility classes directly in your templates — no external builder required.
+              </p>
+              <span class="text-kicker mt-auto">Modern Utilities</span>
+            </div>
+
+            <!-- Card 3: Advanced Core -->
+            <div class="slide-card flex flex-col gap-4">
+              <span class="text-accent text-3xl"><i class="fa-solid fa-layer-group"></i></span>
+              <h3 class="text-heading font-semibold">30+ Field Types</h3>
+              <p class="text-text-dim leading-relaxed">
+                Ships with rich custom field architectures natively: Repeaters, relationships,
+                text editors, color-pickers, files, images, and custom toggle behaviors.
+              </p>
+              <span class="text-kicker mt-auto">Advanced Core</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 8: Section 04 Transition ─────────────────────────── -->
+      <section class="slide slide-glow-tr">
+
+        <!-- slide-content -->
+        <div class="slide-content flex flex-col justify-center h-full gap-6">
+
+          <p class="slide-kicker text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            // Section 04
+          </p>
+
+          <h2 class="slide-title text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            Main <span class="text-accent">Structure</span>
+          </h2>
+
+          <div class="slide-accent-divider w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.45">
+          </div>
+
+          <p class="slide-subtitle text-kicker text-lg max-w-lg"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.55">
+            Clean, predictable, and logical file organization
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 9: File System Breakdown ─────────────────────────── -->
+      <section class="slide">
+
+        <div class="flex flex-col h-full gap-6">
+
+          <!-- slide-header -->
+          <div class="flex flex-col gap-2">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              04. Main Structure
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              File System <span class="text-accent">Breakdown</span>
+            </h2>
+          </div>
+
+          <!-- slide-table -->
+          <div class="slide-table"
+               data-animate="animate-fade-in"
+               data-animate-delay="0.35">
+
+            <div class="slide-table-head">
+              <div class="slide-table-th">File / Folder</div>
+              <div class="slide-table-th">Purpose &amp; Role</div>
+            </div>
+
+            <div class="slide-table-row">
+              <div class="slide-table-key">blockstudio.json</div>
+              <div class="slide-table-val">
+                Global configuration: Configures global settings, handles Tailwind v4 modes,
+                establishes AI context rules, and controls editor scripts.
+              </div>
+            </div>
+
+            <div class="slide-table-row">
+              <div class="slide-table-key">
+                blockstudio/
+                <span class="text-text-dim ml-1">(dir)</span>
+              </div>
+              <div class="slide-table-val">
+                Block Repository: Centralized directory where blocks live. Dropping a folder
+                inside auto-registers it immediately in WordPress.
+              </div>
+            </div>
+
+            <div class="slide-table-row">
+              <div class="slide-table-key">block.json</div>
+              <div class="slide-table-val">
+                Metadata &amp; Schema: Defines block title, tags, icons, search categories,
+                and field configurations using a declarative JSON schema.
+              </div>
+            </div>
+
+            <div class="slide-table-row">
+              <div class="slide-table-key">index.twig</div>
+              <div class="slide-table-val">
+                Templating Markup: Primary rendering template. Output field values using
+                simple syntax such as <code class="text-code text-accent">{{ a.field_name }}</code>.
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 10: Development Workflow ─────────────────────────── -->
+      <section class="slide">
+
+        <div class="flex flex-col h-full gap-6">
+
+          <!-- slide-header -->
+          <div class="flex flex-col gap-2">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              04. Main Structure
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Development <span class="text-accent">Workflow</span>
+            </h2>
+          </div>
+
+          <!-- slide-split-flex -->
+          <div class="slide-split-flex">
+
+            <!-- Left: Text + Code snippet -->
+            <div class="flex flex-col justify-center gap-5"
+                 data-animate="animate-fade-in"
+                 data-animate-delay="0.35">
+
+              <h3 class="text-heading font-semibold">Logic &amp; Scoped Styles</h3>
+
+              <p class="text-text-dim leading-relaxed">
+                Every block receives its own
+                <code class="text-code text-accent">style.css</code> stylesheet — dynamically
+                auto-compiled, scoped, and minified instantly on changes. This guarantees
+                <span class="text-text-main">zero style leakage</span> to other parts of
+                your theme or dashboard.
+              </p>
+
+              <p class="text-text-dim leading-relaxed">
+                Supports modern nesting, native SCSS-like capabilities, and fast utility rendering.
+              </p>
+
+              <div class="slide-code-block">
+                <div><span class="slide-code-prompt">// Scoped CSS compiled instantly:</span></div>
+                <div><span class="slide-code-value">.block-hero {</span></div>
+                <div>
+                  &nbsp;&nbsp;&nbsp;&nbsp;<span class="slide-code-prompt">@apply</span>
+                  <span class="slide-code-value">bg-blue-500 text-white p-8;</span>
+                </div>
+                <div><span class="slide-code-value">}</span></div>
+              </div>
+
+            </div>
+
+            <!-- Right: IDE screenshot -->
+            <div class="slide-card overflow-hidden p-0"
+                 data-animate="animate-scale-in"
+                 data-animate-delay="0.3">
+              <img src="https://i.sstatic.net/HLzhF.png"
+                   alt="IDE editor with organised code"
+                   class="w-full h-full object-cover" />
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 11: Section 05 Transition ────────────────────────── -->
+      <section class="slide slide-glow-tr">
+
+        <!-- slide-content -->
+        <div class="slide-content flex flex-col justify-center h-full gap-6">
+
+          <p class="slide-kicker text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            // Section 05
+          </p>
+
+          <h2 class="slide-title text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            SWOT <span class="text-accent">Analysis</span>
+          </h2>
+
+          <div class="slide-accent-divider w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.45">
+          </div>
+
+          <p class="slide-subtitle text-kicker text-lg max-w-lg"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.55">
+            Strategic Overview of the Blockstudio Framework
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 12: Strengths & Opportunities ────────────────────── -->
+      <section class="slide">
+
+        <div class="flex flex-col h-full gap-6">
+
+          <!-- slide-header -->
+          <div class="flex flex-col gap-2">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              05. SWOT Analysis
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Strengths &amp; <span class="text-accent">Opportunities</span>
+            </h2>
+          </div>
+
+          <!-- slide-split-flex -->
+          <div class="slide-split-flex"
+               data-animate="animate-scale-in"
+               data-animate-delay="0.35">
+
+            <!-- Strengths -->
+            <div class="slide-swot-card">
+              <div class="slide-swot-label">
+                <span class="slide-swot-dot bg-positive"></span>
+                <span class="text-positive">Strengths</span>
+                <span class="text-text-dim ml-1">— Internal Positive</span>
+              </div>
+              <ul class="slide-swot-list">
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-positive">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Rapid Prototyping</span>
+                    — Generate blocks instantly without local Webpack or Node bundlers.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-positive">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Front-End Control</span>
+                    — Engineers own custom layouts from styling to templating without relying on PHP.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-positive">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Efficient Architecture</span>
+                    — Accelerates feedback loops and speeds up site delivery milestones.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-positive">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Open Source</span>
+                    — 100% free with an open codebase.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Opportunities -->
+            <div class="slide-swot-card">
+              <div class="slide-swot-label">
+                <span class="slide-swot-dot bg-accent"></span>
+                <span class="text-accent">Opportunities</span>
+                <span class="text-text-dim ml-1">— External Positive</span>
+              </div>
+              <ul class="slide-swot-list">
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-accent">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">First-Mover Edge</span>
+                    — Establish faster build structures to outpace agency competitors.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-accent">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">AI Native Integration</span>
+                    — Declarative, file-system structure is highly optimised for AI code generation (prompt-to-block).
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-accent">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Ecosystem Alignment</span>
+                    — Fully scales alongside the modern direction of WordPress Core.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 13: Weaknesses & Threats ─────────────────────────── -->
+      <section class="slide">
+
+        <div class="flex flex-col h-full gap-6">
+
+          <!-- slide-header -->
+          <div class="flex flex-col gap-2">
+            <p class="text-kicker font-mono"
+               data-animate="animate-slide-down"
+               data-animate-delay="0.1">
+              05. SWOT Analysis
+            </p>
+            <h2 class="text-slide-title"
+                data-animate="animate-slide-up"
+                data-animate-delay="0.2">
+              Weaknesses &amp; <span class="text-danger">Threats</span>
+            </h2>
+          </div>
+
+          <!-- slide-split-flex -->
+          <div class="slide-split-flex"
+               data-animate="animate-scale-in"
+               data-animate-delay="0.35">
+
+            <!-- Weaknesses -->
+            <div class="slide-swot-card">
+              <div class="slide-swot-label">
+                <span class="slide-swot-dot bg-warning"></span>
+                <span class="text-warning">Weaknesses</span>
+                <span class="text-text-dim ml-1">— Internal Negative</span>
+              </div>
+              <ul class="slide-swot-list">
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-warning">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Ecosystem Size</span>
+                    — Smaller community and fewer third-party add-ons compared to legacy systems like ACF.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-warning">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Emergent Bugs</span>
+                    — Occasionally requires tracking active open issues and patches on GitHub.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-warning">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Learning Curve</span>
+                    — Team must adapt to structured, file-based layouts and Twig templating syntax.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Threats -->
+            <div class="slide-swot-card">
+              <div class="slide-swot-label">
+                <span class="slide-swot-dot bg-danger"></span>
+                <span class="text-danger">Threats</span>
+                <span class="text-text-dim ml-1">— External Negative</span>
+              </div>
+              <ul class="slide-swot-list">
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-danger">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Security Risks</span>
+                    — Vulnerability risks if developers rely blindly on unreviewed AI-generated templates.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-danger">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Framework Dependencies</span>
+                    — Breaking refactors in WordPress Core's block APIs could require framework adjustments.
+                  </span>
+                </li>
+                <li class="slide-swot-item">
+                  <span class="slide-swot-bullet text-danger">▸</span>
+                  <span>
+                    <span class="slide-swot-item-label">Legacy Conflicts</span>
+                    — Edge-case challenges with outdated or poorly optimised third-party plugins.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ── Slide 14: Outro / Demo Time ────────────────────────────── -->
+      <section class="slide slide-glow-tr">
+
+        <div class="flex flex-col justify-center h-full gap-6">
+
+          <p class="text-kicker font-mono"
+             data-animate="animate-slide-down"
+             data-animate-delay="0.1">
+            // Time to explore
+          </p>
+
+          <h1 class="text-hero text-text-main leading-none"
+              data-animate="animate-slide-up"
+              data-animate-delay="0.2">
+            DEMO <span class="text-accent">TIME</span>
+          </h1>
+
+          <div class="w-24 h-px bg-accent"
+               data-animate="animate-accent-line"
+               data-animate-delay="0.4">
+          </div>
+
+          <p class="text-xl text-text-dim"
+             data-animate="animate-fade-in"
+             data-animate-delay="0.5">
+            Questions? Let's dive deep into the source code!
+          </p>
+
+          <div class="flex flex-col gap-2"
+               data-animate="animate-fade-in"
+               data-animate-delay="0.65">
+            <p class="text-kicker">
+              <span class="text-text-dim">Official Site</span>
+              <span class="text-border-light mx-2 font-mono">|</span>
+              <span class="text-accent font-mono">www.blockstudio.dev</span>
+            </p>
+            <p class="text-kicker">
+              <span class="text-text-dim">Repository</span>
+              <span class="text-border-light mx-2 font-mono">|</span>
+              <span class="text-accent font-mono">github.com/inline0/blockstudio</span>
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+    </div><!-- /presentation -->
+
+    <script type="module" src="/src/scripts/presentation.js"></script>
+  </body>
+</html>

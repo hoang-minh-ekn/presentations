@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blockstudio — Presentations</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body class="bg-bg-deep text-text-main min-h-screen font-sans">
+
+    <!-- index-header -->
+    <header class="index-header border-b border-border-subtle px-16 py-8 flex items-center justify-between">
+      <div class="index-logo flex items-center gap-3">
+        <span class="text-accent font-mono text-kicker">▶</span>
+        <span class="font-sans font-bold text-xl tracking-tight">Blockstudio</span>
+      </div>
+      <span class="index-tagline text-kicker text-sm">Presentations</span>
+    </header>
+
+    <!-- index-body -->
+    <main class="index-body max-w-5xl mx-auto px-16 py-20">
+
+      <!-- index-hero -->
+      <div class="index-hero mb-16">
+        <p class="index-hero-kicker text-kicker text-sm mb-3 font-mono">// all decks</p>
+        <h1 class="index-hero-title text-4xl font-bold leading-tight">
+          Presentation <span class="text-accent">Library</span>
+        </h1>
+      </div>
+
+      <!-- index-grid -->
+      <ul class="index-grid grid grid-cols-3 gap-8 list-none p-0 m-0">
+
+        <!-- index-card: sample entry -->
+        <li class="index-card slide-card hover:border-accent transition-colors duration-200 cursor-pointer group">
+          <a href="/src/presentations/sample-presentation.html" class="index-card-link block no-underline text-inherit">
+            <p class="index-card-label text-kicker text-xs font-mono mb-3">01</p>
+            <h2 class="index-card-title text-heading font-bold mb-2 group-hover:text-accent transition-colors">
+              Sample Presentation
+            </h2>
+            <p class="index-card-desc text-text-dim text-sm leading-relaxed">
+              A starter deck demonstrating the Blockstudio slide system with design tokens and animations.
+            </p>
+            <span class="index-card-arrow text-accent text-sm font-mono mt-4 block opacity-0 group-hover:opacity-100 transition-opacity">
+              Open →
+            </span>
+          </a>
+        </li>
+
+        <!-- blockstudio-part-1 -->
+        <li class="index-card slide-card hover:border-accent transition-colors duration-200 cursor-pointer group">
+          <a href="/src/presentations/blockstudio-part-1.html" class="index-card-link block no-underline text-inherit">
+            <p class="index-card-label text-kicker text-xs font-mono mb-3">02</p>
+            <h2 class="index-card-title text-heading font-bold mb-2 group-hover:text-accent transition-colors">
+              Blockstudio Part 1
+            </h2>
+            <p class="index-card-desc text-text-dim text-sm leading-relaxed">
+              Modern Block Development Framework — intro, installation, core features, file structure, and SWOT analysis.
+            </p>
+            <span class="index-card-arrow text-accent text-sm font-mono mt-4 block opacity-0 group-hover:opacity-100 transition-opacity">
+              Open →
+            </span>
+          </a>
+        </li>
+
+        <!-- Add new presentations above this comment -->
+
+      </ul>
+    </main>
+
+    <script type="module" src="/src/scripts/presentation.js"></script>
+  </body>
+</html>

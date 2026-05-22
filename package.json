@@ -1,0 +1,22 @@
+{
+  "name": "blockstudio-present",
+  "version": "1.0.0",
+  "description": "Blockstudio presentation tool",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "tailwindcss": "^4.3.0",
+    "vite": "^8.0.14"
+  },
+  "dependencies": {
+    "jquery": "^4.0.0",
+    "motion": "^12.40.0"
+  }
+}
